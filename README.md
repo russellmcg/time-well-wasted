@@ -8,6 +8,9 @@
 
 [Watch the full video on YouTube](https://youtu.be/r4m5r6mJpDM) · [Download the MP4](https://raw.githubusercontent.com/russellmcg/time-well-wasted/main/media/time-well-wasted.mp4)
 
+I wanted a ClockClock 24 for my office. They’re about $8,000, so I figured I’d save some money and make my own. Seemed reasonable at the time.
+
+We’re now on version 1.32. It has a slider for how black the black is.
 
 Your phone already tells the time. This one needs 24 little clock faces, at least 48 moving hands, and a television. The studio name is doing a lot of work here.
 
@@ -36,6 +39,10 @@ The previews are rendered from the same clock graphics and hand-motion code as t
 If you already installed **Kinetic Clock 24** from this repo, install the renamed APK over it to keep your settings. This build is for Android TV and Google TV, including TVs like the Hisense CanvasTV.
 
 APK SHA-256: `83864dce765dffe2b70ddfbfffe547c21dd3f2c447c7daa346d57a52014d9b55`
+
+![The wall clock and the small desk display both read 6:31](media/office-clock.jpg)
+
+*Both screens say 6:31. The one on the desk came that way.*
 
 ## Inspiration
 
