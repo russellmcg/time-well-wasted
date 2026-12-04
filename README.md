@@ -4,7 +4,7 @@
 
 Your phone already tells the time. This one needs 24 little clock faces, at least 48 moving hands, and a television. The studio name is doing a lot of work here.
 
-[**Download the signed Android TV APK (v1.32)**](https://raw.githubusercontent.com/russellmcg/kinetic-clock-24/main/Time-Well-Wasted-TV-v1.32.apk)
+[**Download the signed Android TV APK (v1.32)**](https://raw.githubusercontent.com/russellmcg/time-well-wasted/main/Time-Well-Wasted-TV-v1.32.apk)
 
 ## What it does
 
@@ -16,13 +16,13 @@ The app reads your TV’s local time and maps each digit onto six dials. The han
 
 ## See it in action
 
-[![Time Well Wasted running on a TV. Click to play the video.](media/clock-on-tv-loop.gif)](https://raw.githubusercontent.com/russellmcg/kinetic-clock-24/main/media/clock-on-tv.mp4)
+[![Time Well Wasted running on a TV. Click to play the video.](media/clock-on-tv-loop.gif)](https://raw.githubusercontent.com/russellmcg/time-well-wasted/main/media/clock-on-tv.mp4)
 
-[Watch Time Well Wasted on a real TV](https://raw.githubusercontent.com/russellmcg/kinetic-clock-24/main/media/clock-on-tv.mp4)
+[Watch Time Well Wasted on a real TV](https://raw.githubusercontent.com/russellmcg/time-well-wasted/main/media/clock-on-tv.mp4)
 
 ![Animated preview of the Aligned Spin transition from 04:30 to 04:31](media/clock-demo.gif)
 
-[Watch the 18-second MP4 demo](https://raw.githubusercontent.com/russellmcg/kinetic-clock-24/main/media/clock-demo.mp4)
+[Watch the 18-second MP4 demo](https://raw.githubusercontent.com/russellmcg/time-well-wasted/main/media/clock-demo.mp4)
 
 | Black face | White face |
 | --- | --- |
