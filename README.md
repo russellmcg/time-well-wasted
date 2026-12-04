@@ -16,9 +16,9 @@ The app reads your TV’s local time and maps each digit onto six dials. The han
 
 ## See it in action
 
-[![Time Well Wasted running on a TV. Click to play the video.](https://cdn.jsdelivr.net/gh/russellmcg/time-well-wasted@main/media/clock-on-tv-loop.gif)](https://cdn.jsdelivr.net/gh/russellmcg/time-well-wasted@main/media/clock-on-tv.mp4)
+[![Time Well Wasted running on a TV. Click to watch on YouTube.](https://cdn.jsdelivr.net/gh/russellmcg/time-well-wasted@main/media/clock-on-tv-loop.gif)](https://youtu.be/r4m5r6mJpDM)
 
-[Watch Time Well Wasted on a real TV](https://cdn.jsdelivr.net/gh/russellmcg/time-well-wasted@main/media/clock-on-tv.mp4)
+[Watch Time Well Wasted on YouTube](https://youtu.be/r4m5r6mJpDM)
 
 ![Animated preview of the Aligned Spin transition from 04:30 to 04:31](media/clock-demo.gif)
 
