@@ -16,6 +16,10 @@ The app reads your TV’s local time and maps each digit onto six dials. The han
 
 ## See it in action
 
+[![Time Well Wasted running on a TV. Click to play the video.](media/clock-on-tv.webp)](https://raw.githubusercontent.com/russellmcg/kinetic-clock-24/main/media/clock-on-tv.mp4)
+
+[Watch Time Well Wasted on a real TV](https://raw.githubusercontent.com/russellmcg/kinetic-clock-24/main/media/clock-on-tv.mp4)
+
 ![Animated preview of the Aligned Spin transition from 04:30 to 04:31](media/clock-demo.gif)
 
 [Watch the 18-second MP4 demo](https://raw.githubusercontent.com/russellmcg/kinetic-clock-24/main/media/clock-demo.mp4)
