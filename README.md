@@ -2,6 +2,13 @@
 
 **A wildly overengineered clock for Android TV and Google TV.** Built by Waste of Time Studios.
 
+## See it in action
+
+![Looping preview from the Time Well Wasted video](media/time-well-wasted-preview.gif)
+
+[Watch the full video on YouTube](https://youtu.be/r4m5r6mJpDM) · [Download the MP4](https://raw.githubusercontent.com/russellmcg/time-well-wasted/main/media/time-well-wasted.mp4)
+
+
 Your phone already tells the time. This one needs 24 little clock faces, at least 48 moving hands, and a television. The studio name is doing a lot of work here.
 
 [**Download the signed Android TV APK (v1.32)**](https://raw.githubusercontent.com/russellmcg/time-well-wasted/main/Time-Well-Wasted-TV-v1.32.apk)
@@ -13,12 +20,6 @@ It turns your TV into a full-screen kinetic clock. On each minute change, the ha
 ## How it works
 
 The app reads your TV’s local time and maps each digit onto six dials. The hands line up to form the strokes, and an extra hand can rotate out to finish a junction on digits like 3 or 8. Android runs the clock in a full-screen WebView with its graphics and animation bundled locally. It works offline and remembers your settings.
-
-## See it in action
-
-![Looping preview from the Time Well Wasted video](media/time-well-wasted-preview.gif)
-
-[Watch the full video on YouTube](https://youtu.be/r4m5r6mJpDM) · [Download the MP4](https://raw.githubusercontent.com/russellmcg/time-well-wasted/main/media/time-well-wasted.mp4)
 
 | Black face | White face |
 | --- | --- |
