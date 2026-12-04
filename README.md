@@ -10,11 +10,11 @@
 
 I wanted a ClockClock 24 for my office. They’re about $8,000, so I figured I’d save some money and make my own. Seemed reasonable at the time.
 
-We’re now on version 1.32. It has a slider for how black the black is.
+We’re now on version 1.33. It has a slider for how black the black is, and the arrow buttons have jobs now.
 
 Your phone already tells the time. This one needs 24 little clock faces, at least 48 moving hands, and a television. The studio name is doing a lot of work here.
 
-[**Download the signed Android TV APK (v1.32)**](https://raw.githubusercontent.com/russellmcg/time-well-wasted/main/Time-Well-Wasted-TV-v1.32.apk)
+[**Download the signed Android TV APK (v1.33)**](https://raw.githubusercontent.com/russellmcg/time-well-wasted/main/Time-Well-Wasted-TV-v1.33.apk)
 
 ## What it does
 
@@ -34,11 +34,20 @@ The previews are rendered from the same clock graphics and hand-motion code as t
 
 1. Download the signed APK above. On your TV, you can enter the direct link in **Downloader by AFTVnews**, or copy the APK to a USB drive and open it from a TV file manager.
 2. Open the APK and choose **Install**. If Google TV asks, select **Settings**, enable **Allow from this source** for the app that opened the file, then reopen the APK.
-3. Open **Time Well Wasted** from your TV’s Apps screen. Press **Up** for settings and **OK** to switch between the black and white faces.
+3. Open **Time Well Wasted** from your TV’s Apps screen. Use the remote controls below.
 
-If you already installed **Kinetic Clock 24** from this repo, install the renamed APK over it to keep your settings. This build is for Android TV and Google TV, including TVs like the Hisense CanvasTV.
+If you have **v1.32 or earlier**, uninstall it before installing v1.33. The signing key changed, so Android requires a fresh install and your saved settings will reset. Fresh installs can skip this step. This build is for Android TV and Google TV, including TVs like the Hisense CanvasTV.
 
-APK SHA-256: `83864dce765dffe2b70ddfbfffe547c21dd3f2c447c7daa346d57a52014d9b55`
+| TV remote | Action |
+| --- | --- |
+| Left / Right | Cycle animation styles and preview the selection |
+| Up / Down | Cycle border colors |
+| OK | Switch between black and white clock faces |
+| Hold OK | Open settings |
+
+The clock remembers your animation and border color.
+
+APK SHA-256: `5c1dc22b6f9e5eec5ed0ddd9c4a31eb115a8bcff46ba8bb4ab6a6b8ec962a544`
 
 ![The wall clock and the small desk display both read 6:31](media/office-clock.jpg)
 
